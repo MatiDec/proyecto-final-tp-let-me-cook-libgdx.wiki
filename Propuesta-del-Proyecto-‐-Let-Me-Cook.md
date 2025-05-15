@@ -31,9 +31,9 @@ Multijugador: Investigar cómo realizar una conexión entre 2 copias del juego p
 
 Un ejemplo a modo de boceto de cómo se vería una partida de Let Me Cook es de la siguiente manera:
 _Las imágenes están a modo de ejemplo, no son indicadores del producto final._
-![Boceto de la distribución del mapa del juego](https://drive.google.com/file/d/1jpvBSH8cEhcg1Rj0NIJEtslwddRqjr1o/view?usp=drive_link)
-![Boceto de la cocina en el mapa del juego](https://drive.google.com/file/d/1LPPssaYN_M3IHKGhGbRzmLs4JSGOGwF5/view?usp=drive_link)
-![Boceto del calendario de actividades en la interfaz del juego](https://drive.google.com/file/d/1YwlRalzCq532ICSmGxyW1y-YMBu-HEVw/view?usp=drive_link)
+![Boceto de la distribución del mapa del juego](https://github.com/user-attachments/assets/5d5c13c7-a757-433d-a132-44eae0ad5d01)
+![Boceto de la cocina en el mapa del juego](https://github.com/user-attachments/assets/5bb2c8d5-a80b-49ba-b754-ba104e7fcc64)
+![Boceto del calendario de actividades en la interfaz del juego](https://github.com/user-attachments/assets/ac6c76ce-b639-4b1c-8d44-d6e965fe6dbb)
 
 **Pedidos activos:** Se podrán ver durante toda la partida en la interfaz gráfica todos los pedidos activos de los clientes. Cada vez que se complete un pedido, éste desaparecerá de la lista emitiendo un sonido de aviso de recompensa y se sumarán los puntos correspondientes al tipo de comida y el tiempo que haya tardado (especificado más adelante en el documento).
 
@@ -46,16 +46,17 @@ _Las imágenes están a modo de ejemplo, no son indicadores del producto final._
 ## _**3.2. Concepto y trama del juego**_
 
 El jugador es empleado pasante de una cadena de comida rápida, la cual cuenta con múltiples sucursales y distintos turnos de trabajo. Está en la etapa de prueba, la cual será de 7 días y según su desempeño entrará o no al trabajo. Le asignan una carga de trabajo muy pesada, ya que tiene que atender a los clientes y, por falta de personal, también debe preparar, cocinar y entregar los pedidos (En el caso del modo multijugador, ambos jugadores son los contratados con el mismo fin).
-![Referencia de elaboración de una hamburguesa](https://drive.google.com/file/d/1Eo3hKkJy6jnVLV-pF3vUXMpEs0gtrwja/view?usp=drive_link)
-![Referencia de area de atención al cliente](https://drive.google.com/file/d/1MWmkYUqp2zLCrXgNJ5s1nY-n3Xgcjzp6/view?usp=drive_link)
+![Referencia de elaboración de una hamburguesa](https://github.com/user-attachments/assets/607f10be-1fff-475c-92a4-b7fd7632c937)
+![Referencia de area de atención al cliente](https://github.com/user-attachments/assets/ce5d95b0-730e-4109-b701-210caeeea687)
+
 _Referencias: Papa's Burgueria_
 
 ## _**3.3. Vista y Aspecto gráfico**_
 
 “Let Me Cook” se presentará con una vista desde arriba (top view) similar a la del juego “Hotline Miami”. El jugador podrá ver tanto los ingredientes a utilizar, los pedidos de los clientes, el nivel de tolerancia de los mismos, y el progreso de cocina de cada plato que se esté elaborando en ese momento.
-![Referencia 1 de la vista del jugador](https://drive.google.com/file/d/1Yk6CL2jxSSWS9DRapHOrwHwsSnqx2rXq/view?usp=drive_link)
+![Referencia 1 de la vista y aspecto gráfico del juego](https://github.com/user-attachments/assets/4be99a63-b7a8-4287-b094-292da1467b3b)
 _Referencia: Hotline Miami_
-![Referencia 2 de vista y aspecto grafico del juego] (https://drive.google.com/file/d/1OZchcqW03FO0IBaW32ZgNzHd7vkuc_wS/view?usp=drive_link)
+![Referencia 2 de vista y aspecto grafico del juego](https://github.com/user-attachments/assets/3d7e890a-5fe0-41e9-97b4-ee59df9aa0f1)
 _Referencia: Overcooked_
 ## _**3.4. Controles del Juego**_
 
@@ -79,15 +80,15 @@ _Referencia: Overcooked_
 
 Cada turno durará 15 minutos y el mismo sólo será interrumpido en caso de que el jugador no atienda a ningún cliente en un lapso de 5 minutos.
 
-![Boceto de calendario de Actividades] (https://drive.google.com/file/d/1DNLefrO7EsPgxOGX_9wIQXGXSXyqXMjN/view?usp=drive_link)
+![Boceto de calendario de Actividades](https://github.com/user-attachments/assets/c956f3b1-2c18-4b0c-8244-4dcc4e691b87)
 
 **Tiempos de cocción:** Cada comida tiene un tiempo de cocción distinto, si el tiempo de cocción máximo es superado, la misma deberá de ser desechada. El tiempo de cocción mínimo es de 5 segundos y el máximo es de 15. Mientras se cocina la comida, se emitirá un sonido de temporizador (tic tac).
 
-![Boceto de tiempo de cocción] (https://drive.google.com/file/d/1RZoeb-Md1RnL0Pk_-TfeciOnAgvIG2XV/view?usp=drive_link)
+![Boceto de tiempo de cocción](https://github.com/user-attachments/assets/f83985e7-cfef-4ca6-b3e4-1c53f68ab899)
 
 **Cambios en la sucursal:** En ocasiones una máquina estará fuera de servicio y/o el piso se encontrará mojado lo que ocasionará que el jugador se resbale. Si la máquina está fuera de servicio, cuando el jugador quiera interactuar con la máquina se emitirá un sonido de error.
 
-![Boceto de maquina fuera de servicio] (https://drive.google.com/file/d/1LH8SL8oMiEZgLdYdG6cbPdnKvwnUbdGD/view?usp=drive_link)
+![Boceto de maquina fuera de servicio](https://github.com/user-attachments/assets/7707e195-f3bb-4280-81f7-fb275e525962)
 
 ## _**3.6. Reglas y Objetivos**_
  
@@ -107,7 +108,7 @@ El jugador tendrá durante la semana que concurrir a distintas sucursales en dis
 
 **Personajes No Jugables (PNJs):** Los PNJs son los clientes, con los cuales se interactúa para obtener sus pedidos.
 
-![Referencia de interacción con cliente] (https://drive.google.com/file/d/1K6doKhCoFxL6ZQ8TgxjKQ3qdzWvJAaZB/view?usp=drive_link)
+![Referencia de interacción con cliente](https://github.com/user-attachments/assets/b55f9ba2-fece-434f-a6ef-e1c40c61cb52)
 
 ## _**3.9. Elementos**_
 
@@ -129,7 +130,7 @@ Los jugadores pueden acceder a las estaciones de trabajo para realizar diversas 
 
 **Mesa de ensamblaje:** El jugador brindará todos los elementos a la mesa de ensamblaje para el armado final del pedido y la posterior entrega al cliente.
 
-![Referencia de mesas de ensamblaje] (https://drive.google.com/file/d/1xiMgjEeu1av8h-RbxV5haF-EsiiOQLLp/view?usp=drive_link)
+![Referencia de mesas de ensamblaje](https://github.com/user-attachments/assets/bfad9523-a724-47cf-b87c-e7e2f49bb81c)
 
 **Recetas y comidas:**
 
