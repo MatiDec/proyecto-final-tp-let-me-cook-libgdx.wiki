@@ -1,5 +1,5 @@
 # Propuesta del Juego - Let Me Cook
-# 1. Introducción
+# **1. Introducción**
 
 ## 1.1 Objetivo
 El objetivo del trabajo es diseñar y desarrollar un videojuego en red de cocina cooperativa en 2D, inspirado en las mecánicas del juego Overcooked, el cual es un juego casual de cocina cooperativo en el que los jugadores deben preparar, cocinar y servir platos en un restaurante antes que los clientes se vayan del local. Nuestro juego será programado en Java con la integración y uso del software Eclipse en su versión 2025-04
