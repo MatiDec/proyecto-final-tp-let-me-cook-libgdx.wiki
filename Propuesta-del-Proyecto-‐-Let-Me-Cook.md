@@ -2,7 +2,7 @@
 # **1. Introducción**
 
 ## _**1.1 Objetivo**_
-El objetivo del trabajo es diseñar y desarrollar un videojuego en red de cocina cooperativa en 2D, inspirado en las mecánicas del juego Overcooked, el cual es un juego casual de cocina cooperativo en el que los jugadores deben preparar, cocinar y servir platos en un restaurante antes que los clientes se vayan del local. Nuestro juego será programado en Java con la integración y uso del software Eclipse en su versión 2025-04
+El objetivo del trabajo es diseñar y desarrollar un videojuego en red de cocina cooperativa en 2D, inspirado en las mecánicas del juego Overcooked, el cual es un juego casual de cocina cooperativo en el que los jugadores deben preparar, cocinar y servir platos en un restaurante antes que los clientes se vayan del local. Nuestro juego será programado en Java con la integración y uso del software Intellij IDEA con la inclusión de la biblioteca libGDX.
 
 El propósito del proyecto es lograr poner en práctica los conocimientos adquiridos en la materia, expresado en el diseño y desarrollo de un videojuego completo funcional en red, además de mejorar y perfeccionar los dichos conocimientos por medio del trabajo en el juego.
 
@@ -60,7 +60,7 @@ _Referencia: Hotline Miami_
 _Referencia: Overcooked_
 ## _**3.4. Controles del Juego**_
 
-**Movimiento:** Las teclas de flechas (↑, ↓, ←, →) o las teclas W, A, S, D para mover al personaje en las cuatro direcciones. El mismo cuenta con una velocidad de una tile por segundo (cada tile mide 32x32 píxeles en una resolución de 1920x1080). En caso de que el piso esté mojado la velocidad del jugador será de 2 tiles por segundo y el mismo no frenara instantáneamente al dejar de pulsar la tecla. 
+**Movimiento:** Las teclas de flechas (↑, ↓, ←, →) o las teclas W, A, S, D para mover al personaje en las cuatro direcciones. El mismo cuenta con una velocidad de una tile por segundo (cada tile mide 128x128 píxeles en una resolución de 1920x1080). En caso de que el piso esté mojado la velocidad del jugador será de 2 tiles por segundo y el mismo no frenara instantáneamente al dejar de pulsar la tecla. 
 
 **Correr:** La tecla Left shift permite al jugador correr a una velocidad de una tile y media por segundo. En caso de que el piso esté mojado la velocidad será de 2,5 tiles por segundo.
 
