@@ -22,8 +22,8 @@ La creación de 4 escenarios distintos, el desarrollo de, al menos: las mecánic
 
 **Implementación de sonidos:** Buscar cómo implementar sonidos de manera correcta en java.
 **Gráficos y sprites:** Buscar un estilo adecuado para la temática y el diseño de los sprites.
-
-Multijugador: Investigar cómo realizar una conexión entre 2 copias del juego para el modo multijugador.
+**Indicadores:** Investigar cómo hacer los iconos que indican cuando, por ejemplo, un ingrediente se está quemando en el horno y la máquina no esté en la cámara de ese jugador.
+**Multijugador:** Investigar cómo realizar una conexión entre 2 copias del juego para el modo multijugador.
 
 # **3. Descripción de la propuesta**
 
