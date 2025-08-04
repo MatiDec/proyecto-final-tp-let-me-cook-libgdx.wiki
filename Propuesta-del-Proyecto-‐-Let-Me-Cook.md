@@ -171,9 +171,9 @@ Con respecto a la propuesta inicial, actualmente no enfrentamos decisiones de di
   
 ## Mecánicas Implementadas
 
-- **Mecánica de Sistema de recetas:**  
+- **Mecánica de movimiento del jugador:**  El jugador actualmente, una vez iniciado el juego, puede moverse utilizando las teclas W (Subir), A (Ir a la izquierda), S (Bajar), D (Ir a la derecha) para desplazarse por el mapa.
 
-Esta mecánica junta el funcionamiento de una Heladera, un Horno y una 
+- **Mecánica de Sistema de recetas:**  El jugador puede elegir entre diversos ingredientes accediendo a la Heladera. Los ingredientes (solo puede llevar uno a la vez) los puede llevar hacia el Horno, en donde cambiará su estado de cocción en caso de ser posible cocinarlos. El ingrediente cocinado o bien los ingredientes necesarios para llevar a cabo una receta el jugador los debe llevar hacia la Mesa, en la cual podrá juntarlos y, si los ingredientes forman parte de una receta, conseguirá un producto y podrá llevárselo.
 
 ## Informe de Desafíos
 - **Desafío Implementación de Tiled:**  
