@@ -164,15 +164,22 @@ El juego “Let Me Cook” aportará distintas características y mejoras con re
 # _**5. Evolución del juego**_
 
 ## Decisiones de Diseño
+
 - **Descripción general:**  
+
 Con respecto a la propuesta inicial, actualmente no enfrentamos decisiones de diseño muy diversas a las ya planteadas.
   
 ## Mecánicas Implementadas
+
 - **Mecánica de Sistema de recetas:**  
+
 Esta mecánica junta el funcionamiento de una Heladera, un Horno y una 
 
 ## Informe de Desafíos
 - **Desafío Implementación de Tiled:**  
+
   **Descripción:** No conocíamos Tiled, lo que supuso un problema en la implementación del mismo para la creación de mapas.
+
   **Impacto:** frenó un avance importante en el proyecto durante un tiempo hasta que pudimos solucionarlo.
+
   **Solución aplicada:** Luego de investigar la herramienta en profundidad y entender su funcionamiento pudimos implementarlo al proyecto.
