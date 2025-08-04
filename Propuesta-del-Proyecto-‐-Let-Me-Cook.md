@@ -160,3 +160,19 @@ El juego “Let Me Cook” aportará distintas características y mejoras con re
 **Personajes:** Ambos juegos tienen la característica de ser cooperativos, pero se diferencian en el aspecto ya mencionado de la atención al cliente y la posibilidad de trabajar en un mismo espacio. Con respecto a la atención al cliente, los mismos clientes van a tener un diseño único, lo que es innovador con respecto al Overcooked.
 
 **Elementos:** En Let Me Cook se cuenta con gran variedad de elementos y de características relacionados a estos, lo que ofrece una mayor calidad en la experiencia de juego, llevando al jugador a enfrentarse a cada una de estas distintas dificultades que se generan con las estaciones de trabajo, recetas y las mecánicas asociadas a estos elementos.
+
+# _**5. Evolución del juego**_
+
+## Decisiones de Diseño
+- **Descripción general:**  
+Con respecto a la propuesta inicial, actualmente no enfrentamos decisiones de diseño muy diversas a las ya planteadas.
+  
+## Mecánicas Implementadas
+- **Mecánica de Sistema de recetas:**  
+Esta mecánica junta el funcionamiento de una Heladera, un Horno y una 
+
+## Informe de Desafíos
+- **Desafío Implementación de Tiled:**  
+  **Descripción:** No conocíamos Tiled, lo que supuso un problema en la implementación del mismo para la creación de mapas.
+  **Impacto:** frenó un avance importante en el proyecto durante un tiempo hasta que pudimos solucionarlo.
+  **Solución aplicada:** Luego de investigar la herramienta en profundidad y entender su funcionamiento pudimos implementarlo al proyecto.
