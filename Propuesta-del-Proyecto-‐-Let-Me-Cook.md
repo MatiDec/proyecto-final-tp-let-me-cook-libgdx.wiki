@@ -67,7 +67,7 @@ _Referencia: Overcooked_
 
 **Correr:** La tecla Left shift permite al jugador correr a una velocidad de una tile y media por segundo. En caso de que el piso esté mojado la velocidad será de 2,5 tiles por segundo.
 
-**Interacción:** El mouse se utiliza para interactuar con las diversas estaciones de trabajo y clientes en el juego. Haciendo clic izquierdo se puede comenzar a utilizar las diversas estaciones de trabajo para realizar las tareas establecidas y también se utiliza para hablar con PNJs para obtener sus pedidos.
+**Interacción:** Se utiliza el teclado para interactuar con las diversas estaciones de trabajo y clientes en el juego. Con esta interacción se puede comenzar a utilizar las diversas estaciones de trabajo para realizar las tareas establecidas. La interacción con los PNJs se hace desde las máquinas correspondientes a la acción (Ej. Máquina registradora: Registra el pedido del cliente).
 
 **Menú de pausa:** Con la tecla Esc se abre el menú de pausa, el cual, permite acceder a diversas configuraciones de controles y sonido, además del botón de abandonar partida.
 
@@ -77,11 +77,11 @@ _Referencia: Overcooked_
 
 **Atención al cliente:** El jugador deberá de atender a los clientes para obtener sus pedidos, ya sean clientes presenciales o clientes virtuales por medio de la pantalla (solo puede haber un cliente virtual a la vez por pantalla).
 
-**Preparación de pedidos:** El jugador deberá de ir a las diversas estaciones de trabajo para cumplir con las peticiones del cliente, con el fin de entregarle el pedido que solicito. A medida que avanza el tiempo la puntuación que obtendrá al entregar un pedido será menor, teniendo un máximo de 150 puntos obtenibles (si lo entrega en un lapso menor o igual a 30 segundos) y un mínimo de -200 puntos aproximadamente, esto último en caso de no entregar a tiempo o entregar mal el pedido u ambas. Por cada 5 segundos que pasen luego de los 30 segundos iniciales la puntuación obtenible disminuirá en 50 puntos hasta llegar a -200, momento en el cual el cliente se retira restando 200 puntos a la puntuación del jugador.
+**Preparación de pedidos:** El jugador deberá de ir a las diversas estaciones de trabajo para cumplir con las peticiones del cliente, con el fin de entregarle el pedido que solicitó. A medida que avanza el tiempo la puntuación que obtendrá al entregar un pedido será menor, teniendo un máximo de 150 puntos obtenibles (si lo entrega en un lapso menor o igual a 30 segundos) y un mínimo de -200 puntos aproximadamente, esto último en caso de no entregar a tiempo o entregar mal el pedido u ambas. Por cada 5 segundos que pasen luego de los 30 segundos iniciales la puntuación obtenible disminuirá en 50 puntos hasta llegar a -200, momento en el cual el cliente se retira restando 200 puntos a la puntuación del jugador.
 
 **Sucursales y horarios:** Cada vez que el jugador inicia o finaliza una ronda verá un calendario que le indicará los horarios y sucursales en las que trabaja cada día de la semana. En base a las sucursales y horarios, la cantidad de gente y los pedidos serán distintos. Por ejemplo si viene a la mañana los pedidos serán mayoritariamente de desayuno. 
 
-Cada turno durará 15 minutos y el mismo sólo será interrumpido en caso de que el jugador no atienda a ningún cliente en un lapso de 5 minutos.
+Cada turno durará 10 minutos y el mismo sólo será interrumpido en caso de que el jugador no atienda a ningún cliente en un lapso de 2 minutos.
 
 ![Boceto de calendario de Actividades](https://github.com/user-attachments/assets/c956f3b1-2c18-4b0c-8244-4dcc4e691b87)
 
@@ -107,9 +107,9 @@ El jugador tendrá durante la semana que concurrir a distintas sucursales en dis
 
 ## _**3.8. Personajes**_
 
-**Personajes Jugables:** Jugador 1(host de la partida) y Jugador 2.
+**Personajes Jugables:** Jugador 1 y Jugador 2.
 
-**Personajes No Jugables (PNJs):** Los PNJs son los clientes, con los cuales se interactúa para obtener sus pedidos.
+**Personajes No Jugables (PNJs):** Los PNJs son los clientes, con los cuales se interactúa a través de la caja registradora para obtener sus pedidos.
 
 ![Referencia de interacción con cliente](https://github.com/user-attachments/assets/b55f9ba2-fece-434f-a6ef-e1c40c61cb52)
 
@@ -125,7 +125,7 @@ Los jugadores pueden acceder a las estaciones de trabajo para realizar diversas 
 
 **Heladera:** En la heladera el jugador deberá de seleccionar el objeto que desea llevar.
 
-**Máquina de Bebidas:** En la máquina de bebidas el jugador seleccionará un vaso de 3 tamaños posibles y luego lo llenará con el tipo de café que desee.
+**Máquina de Bebidas:** En la máquina de bebidas el jugador seleccionará un vaso de 3 tamaños posibles y luego lo llenará con la bebida que desee.
 
 **Tostadora:** En esta máquina el usuario introducirá el pan y una vez pasado el tiempo se puede retirar la tostada, en caso de pasarse el tiempo de tostado se quemara el pan.
 
@@ -149,7 +149,7 @@ El juego “Let Me Cook” aportará distintas características y mejoras con re
 
 **Mecánicas del juego:** Las mecánicas presentadas en nuestro juego se diferencian con las del Overcooked y mejoran algunos aspectos del juego, como lo puede ser la interacción con los clientes. 
 
-**Interacción con PNJ’s:** En Overcooked el jugador no tiene interacción directa con los clientes, en cambio en Let Me Cook el jugador tiene que atender a los clientes que se presentan en la sucursal como también debe atender los pedidos que se presentan de forma virtual. 
+**Interacción con PNJ’s:** En Overcooked el jugador no tiene interacción directa con los clientes, en cambio en Let Me Cook, si bien es a través de la máquina registradora, el jugador tiene que atender a los clientes que se presentan en la sucursal como también debe atender los pedidos que se presentan de forma virtual. 
 
 **Interacción con los escenarios:** En Overcooked los jugadores están separados en la mayoría de los niveles, mientras que en Let Me Cook los jugadores siempre pueden interactuar con las mismas máquinas y clientes, lo que puede generar una ventaja por el buen trabajo en equipo, o una dificultad extra.
 
@@ -183,3 +183,12 @@ Con respecto a la propuesta inicial, actualmente no enfrentamos decisiones de di
   **Impacto:** frenó un avance importante en el proyecto durante un tiempo hasta que pudimos solucionarlo.
 
   **Solución aplicada:** Luego de investigar la herramienta en profundidad y entender su funcionamiento pudimos implementarlo al proyecto.
+
+- **Desafío Controles del Modo Multijugador (Local):**
+
+  **Descripción:** Los controles que habíamos establecido para los jugadores tenían conflictos para el disfrute del juego.
+
+  **Impacto:** Al utilizar el mouse el Jugador 1, el Jugador 2, jugando desde la misma PC, no podría utilizar el mouse para su partida.
+
+  **Solución aplicada:** Cambiamos los controles para que los del Jugador 1 se encuentren en la parte izquierda del teclado y los del Jugador 2 se encuentren en la parte derecha, evitando el uso del mouse y que la disposición de los controles sea cómoda al jugar de a 2 personas en una misma PC.
+
